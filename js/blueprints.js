@@ -43,10 +43,10 @@ window.AFA_BLUEPRINTS = [
     details: "Educational guidance on credit reports, utilization, payment history, disputes, applications and responsible credit management.",
     inside: ["Reading your credit reports", "Utilization and payment history", "Disputes and documentation", "Responsible application strategy"] },
 
-  { n: "06", slug: "business-credit", title: "Business Credit Blueprint", cat: "credit", tag: "Capital", image: "assets/06.jpg", titled: true, status: "available",
-    short: "Build the financial foundation behind your business.",
-    details: "Business structure, banking hygiene, reporting relationships, documentation and responsible preparation for financing.",
-    inside: ["Entity and banking foundations", "Business credit reporting relationships", "Documentation lenders look for", "Preparing responsibly for financing"] },
+  { n: "06", slug: "business-credit", title: "Business Credit & Funding Blueprint", cat: "credit", tag: "Capital", image: "assets/06-cover.jpg", titled: true, status: "available",
+    short: "Build business credit. Prepare your business for funding.",
+    details: "Frequency Card No. 001. A 39-page field manual in four phases: Structure, Establish, Build and Access. It comes with a Vendor Vault of tiered vendors, lenders, grants and tools, plus a fill-in Business Credit Journal.",
+    inside: ["Phase 01–04: Structure, Establish, Build, Access", "The tier ladder and the PAYDEX clock", "Vendor Vault: tiered vendors, lenders, grants and tools", "Business Credit Journal: checklist, trackers and score log"] },
 
   { n: "07", slug: "living-trust", title: "Living Trust Blueprint", cat: "legacy", tag: "Legacy", image: "assets/07.jpg", titled: true, status: "available",
     short: "Understand the fundamentals of organizing and protecting assets.",
