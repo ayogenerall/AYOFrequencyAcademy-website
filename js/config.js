@@ -12,7 +12,15 @@
 window.AFA_CONFIG = {
   brand: "Ayo Frequency Academy",
 
-  /* Where "Join the waitlist" / "Get notified" submissions go.
+  /* Supabase — customer library, downloads and the waitlist.
+     These two values are PUBLIC by design (safe to ship in a website).
+     Never put a service_role / secret key in this file. */
+  supabase: {
+    url: "https://btjgynydrhjcvamctbft.supabase.co",
+    key: "sb_publishable_EX-XxbAQCrJg8LO-g_S4Iw_GmmXD4SA"
+  },
+
+  /* Waitlist fallbacks (only used if Supabase above is empty).
      Option A (recommended): a form endpoint such as Formspree
        e.g. "https://formspree.io/f/xxxxxxx"
      Option B: leave formEndpoint "" and set contactEmail — the site
@@ -32,7 +40,10 @@ window.AFA_CONFIG = {
   /* Currency label shown before prices. */
   currency: "$",
 
-  /* Per-blueprint checkout + price. Keys are the blueprint numbers. */
+  /* Per-blueprint checkout + price. Keys are the blueprint numbers.
+     Paste the Stripe Payment Link (https://buy.stripe.com/...) as url.
+     The site adds ?client_reference_id=<number> automatically so the
+     purchase lands in the buyer's Library. */
   checkout: {
     "01": { url: "", price: "" }, // Medical Courier
     "02": { url: "", price: "" }, // Real Estate Wholesale

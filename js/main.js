@@ -19,7 +19,9 @@
   const checkout = (n) => (CFG.checkout && CFG.checkout[n]) || { url: "", price: "" };
   const bundleCfg = (k) => (CFG.bundles && CFG.bundles[k]) || { url: "", price: "" };
   const money = (p) => (p === "" || p == null ? "" : (/^\d/.test(String(p)) ? (CFG.currency || "$") + p : String(p)));
-  const canNotify = () => Boolean(CFG.formEndpoint || CFG.contactEmail);
+  const AFA = window.AFA || {};
+  const canNotify = () => (AFA.canNotify ? AFA.canNotify() : Boolean(CFG.formEndpoint || CFG.contactEmail));
+  const buyUrl = (id, url) => (AFA.checkoutUrl ? AFA.checkoutUrl(id) || url : url);
   const byN = (n) => BP.find((b) => b.n === n);
 
   /* ---------------- toast ---------------- */
@@ -199,10 +201,14 @@
   let current = null; // { type:'bp'|'bundle', id }
   let lastFocus = null;
 
-  function setBuy({ url, soon, label, notifyText, subject }) {
+  const mPage = $("#mPage");
+  function setBuy({ id, url, soon, label, notifyText, subject, page }) {
     mNotifyMsg.textContent = "";
     mNotify.reset();
     mNotify.dataset.subject = subject;
+    mNotify.dataset.product = id || "";
+    if (mPage) { mPage.hidden = !page; if (page) mPage.href = page; }
+    url = url ? buyUrl(id, url) : url;
     if (url && !soon) {
       mBuy.hidden = false;
       mBuy.href = url;
@@ -237,7 +243,7 @@
     $("#mInside").innerHTML = p.inside.map((x) => `<li>${esc(x)}</li>`).join("");
     const price = money(c.price);
     $("#mPrice").innerHTML = price ? `<strong>${esc(price)}</strong><span>One-time · digital delivery</span>` : "";
-    setBuy({ url: c.url, soon, label: "Get Blueprint →", subject: p.title,
+    setBuy({ id: n, url: c.url, soon, label: "Get Blueprint →", subject: p.title, page: p.page,
       notifyText: soon ? "This blueprint is in development. Be first to know when it opens." : "Checkout opens soon. Leave your email and we'll send you the link." });
     mNav.hidden = false;
     show();
@@ -259,7 +265,7 @@
     $("#mInside").innerHTML = items.map((p) => `<li>${p.n} · ${esc(p.title)}</li>`).join("");
     const price = money(c.price);
     $("#mPrice").innerHTML = price ? `<strong>${esc(price)}</strong><span>One-time · digital delivery</span>` : "";
-    setBuy({ url: c.url, soon: false, label: b.featured ? "Unlock the Vault →" : "Get the pack →", subject: b.name,
+    setBuy({ id: key, url: c.url, soon: false, label: b.featured ? "Unlock the Vault →" : "Get the pack →", subject: b.name,
       notifyText: `${b.name} opens soon. Join the waitlist and get first access.` });
     mNav.hidden = true;
     show();
@@ -307,25 +313,13 @@
   mNotify.addEventListener("submit", async (e) => {
     e.preventDefault();
     const email = $("#mEmail").value.trim();
-    const subject = mNotify.dataset.subject || "Frequency Academy";
     if (!email) return;
-    if (CFG.formEndpoint) {
-      mNotifyMsg.textContent = "Sending…";
-      try {
-        const r = await fetch(CFG.formEndpoint, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ email, interest: subject, source: "Ayo Frequency Academy website" })
-        });
-        mNotifyMsg.textContent = r.ok ? "You're on the list. Watch your inbox." : "Something went wrong — please try again.";
-        if (r.ok) mNotify.reset();
-      } catch {
-        mNotifyMsg.textContent = "Network error — please try again.";
-      }
-    } else if (CFG.contactEmail) {
-      location.href = `mailto:${CFG.contactEmail}?subject=${encodeURIComponent("Waitlist: " + subject)}&body=${encodeURIComponent("Please notify me when " + subject + " is available.\n\nEmail: " + email)}`;
-      mNotifyMsg.textContent = "Opening your email app…";
-    }
+    mNotifyMsg.textContent = "Sending…";
+    const res = AFA.joinWaitlist
+      ? await AFA.joinWaitlist(email, mNotify.dataset.product, mNotify.dataset.subject)
+      : { ok: false, message: "Please try again shortly." };
+    mNotifyMsg.textContent = res.message;
+    if (res.ok) mNotify.reset();
   });
 
   /* ---------------- search ---------------- */

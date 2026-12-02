@@ -4,3 +4,8 @@ Thumbs.db
 node_modules/
 .vscode/
 .idea/
+
+# Paid blueprint files live in the private Supabase bucket, never in this public repo
+*.pdf
+supabase/.temp/
+.env*

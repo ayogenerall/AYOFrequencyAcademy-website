@@ -551,3 +551,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;op
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* Blueprint 06 cover is a full 2:3 page — show it whole on a garnet field */
+.m-art:has(img[src$="06-cover.jpg"]){background:#36050c}
+.m-art:has(img[src$="06-cover.jpg"])::after{display:none}
+.m-art img[src$="06-cover.jpg"]{object-fit:contain;object-position:center;padding:18px}
+.cover img[src$="06-cover.jpg"]{object-fit:cover;object-position:center top}

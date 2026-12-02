@@ -11,11 +11,20 @@ This is the static website for **Ayo Frequency Academy** by Ayo General. It's pl
 ```
 .
 ├── index.html            ← the site
+├── business-credit-blueprint.html ← product page for blueprint 06 (previews, buy, FAQ)
+├── library.html          ← "My Library": email sign-in + downloads
 ├── 404.html              ← "Wrong frequency" page
 ├── css/styles.css        ← all styling (design tokens at the top)
 ├── js/config.js          ← ✏️ checkout links, prices, socials, waitlist
 ├── js/blueprints.js      ← ✏️ the 16 blueprints + bundles (titles, copy, order)
 ├── js/main.js            ← interactions (filters, modal, search, menu)
+├── js/academy.js         ← checkout links + waitlist (Supabase)
+├── js/page.js            ← product page + library chrome
+├── js/library.js         ← sign-in, owned blueprints, downloads
+├── js/vendor/            ← supabase-js (self-hosted, no CDN)
+├── css/pages.css         ← product page + library styles
+├── assets/previews/06/   ← sample pages shown on the product page
+├── supabase/             ← database schema + Edge Functions (see supabase/README.md)
 ├── assets/               ← logos, crest, blueprint artwork 01–16, icons
 ├── site.webmanifest      ← app icon / install metadata
 ├── robots.txt
@@ -24,6 +33,14 @@ This is the static website for **Ayo Frequency Academy** by Ayo General. It's pl
 ```
 
 ---
+
+## Selling blueprints (Supabase + Stripe)
+
+Blueprint 06 is wired end to end:
+**product page → Stripe Payment Link → `stripe-webhook` records the purchase → buyer signs in on `library.html` → private PDF download.**
+The PDF itself lives in a private Supabase bucket, not in this repo.
+Until a Stripe link is added, every buy button turns into a waitlist that saves emails to Supabase.
+Full setup and Stripe steps: **[supabase/README.md](supabase/README.md)**.
 
 ## Go-live checklist (edit `js/config.js` only)
 
