@@ -157,7 +157,7 @@
   const acqName = { "10": "Car Rental", "02": "Wholesale", "11": "Self Storage", "12": "Print Shop", "13": "Smoke Shop", "14": "Dispensary" };
   $("#acqGrid").innerHTML = acqOrder.map((n) => {
     const p = byN(n); if (!p) return "";
-    return `<a class="acq reveal" href="#blueprint-${n}">
+    return `<a class="acq reveal" href="${p.page ? esc(p.page) : "#blueprint-" + n}">
       <img src="${esc(p.image)}" alt="" loading="lazy">
       ${p.status === "soon" ? `<span class="soon-pill">COMING SOON</span>` : ""}
       <span class="arrow" aria-hidden="true">↗</span>
@@ -236,7 +236,7 @@
     const soon = p.status === "soon";
     current = { type: "bp", id: n };
     mArtWrap.classList.remove("crest-art");
-    mArt.src = p.image; mArt.alt = p.title + " cover artwork";
+    mArt.src = p.cover || p.image; mArt.alt = p.title + " cover artwork";
     $("#mSerial").textContent = `${p.n} / ${TOTAL} · ${(PATHS[p.cat] ? PATHS[p.cat].label : p.tag).toUpperCase()}${soon ? " · COMING SOON" : ""}`;
     $("#mTitle").textContent = p.title;
     $("#mDesc").textContent = p.details;

@@ -557,3 +557,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;op
 .m-art:has(img[src$="06-cover.jpg"])::after{display:none}
 .m-art img[src$="06-cover.jpg"]{object-fit:contain;object-position:center;padding:18px}
 .cover img[src$="06-cover.jpg"]{object-fit:cover;object-position:center top}
+
+/* Blueprint 10 cover (3:4) — whole cover in the modal on a royal field */
+.m-art:has(img[src$="10-cover.jpg"]){background:#0a1d63}
+.m-art:has(img[src$="10-cover.jpg"])::after{display:none}
+.m-art img[src$="10-cover.jpg"]{object-fit:contain;object-position:center;padding:18px}

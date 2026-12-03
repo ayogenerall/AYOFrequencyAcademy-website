@@ -63,10 +63,10 @@ window.AFA_BLUEPRINTS = [
     details: "A practical resale framework covering sourcing, authentication considerations, pricing, listings, fulfillment and repeatable sourcing systems.",
     inside: ["Sourcing channels", "Authentication considerations", "Pricing and listings that sell", "Fulfillment and repeatable systems"] },
 
-  { n: "10", slug: "car-rental", title: "Car Rental Blueprint", cat: "acquisition", tag: "Acquisition", image: "assets/10.jpg", titled: true, status: "available",
-    short: "Build and operate a vehicle-based rental business.",
-    details: "Business-model fundamentals, vehicle selection, utilization, customer experience, risk controls, operations and scaling considerations.",
-    inside: ["Business-model fundamentals", "Vehicle selection and utilization", "Customer experience and risk controls", "Operations and scaling"] },
+  { n: "10", slug: "car-rental", title: "The Complete Car Rental Business Blueprint", cat: "acquisition", tag: "Acquisition", image: "assets/10.jpg", cover: "assets/10-cover.jpg", page: "car-rental-blueprint.html", titled: true, status: "available",
+    short: "From your first vehicle to a systemized rental fleet.",
+    details: "Prestige Motion Case Study Edition. A 40-page operating guide in five stages (Validate, Launch, Operate, Optimize, Expand) and twelve chapters, with 8 SOPs, 6 worksheets, a launch checklist and a 90-day plan.",
+    inside: ["Business model, setup and the insurance gate", "First vehicle, pricing and unit economics", "Booking, protection, pickup and return", "Cash, maintenance and the second-vehicle gate"] },
 
   { n: "11", slug: "self-storage", title: "Self Storage Blueprint", cat: "acquisition", tag: "Asset", image: "assets/11.jpg", titled: true, status: "available",
     short: "Understand the operating model behind storage assets.",

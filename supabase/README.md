@@ -27,9 +27,13 @@ Buyers sign in on `library.html` with a one-time email link (no password). A pur
 
 ## One-time setup (≈5 minutes)
 
-### 1. Upload the blueprint PDF
-Supabase Dashboard → **Storage → blueprints** → create folder **`06`** → upload
-**`AFA-06-Business-Credit-Funding-Blueprint.pdf`** (exact file name).
+### 1. Upload the blueprint PDFs
+Supabase Dashboard → **Storage → blueprints** → create a folder per blueprint and upload (exact file names):
+
+| Folder | File |
+|---|---|
+| `06` | `AFA-06-Business-Credit-Funding-Blueprint.pdf` |
+| `10` | `AFA-10-Car-Rental-Business-Blueprint.pdf` |
 
 > The PDF is **not** in this GitHub repo on purpose. The repo is public; the bucket is private.
 
@@ -52,9 +56,11 @@ Supabase's built-in email is limited to a few messages per hour. Before launch, 
 2. **Stripe → Payment Links**: create a link for that price.
    - *After payment* → **Don't show confirmation page** → redirect to
      `https://ayogenerall.github.io/AYOFrequencyAcademy-website/library.html?purchased=06`
+     (use `purchased=10` on the Car Rental link)
 3. Paste the link and price into `js/config.js`:
    ```js
    "06": { url: "https://buy.stripe.com/xxxx", price: "47" },
+   "10": { url: "https://buy.stripe.com/yyyy", price: "47" },
    ```
    The site adds `?client_reference_id=06` automatically, so the webhook knows what was bought.
 4. **Stripe → Developers → Webhooks → Add endpoint**
