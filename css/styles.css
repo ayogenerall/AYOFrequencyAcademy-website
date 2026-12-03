@@ -562,3 +562,5 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;op
 .m-art:has(img[src$="10-cover.jpg"]){background:#0a1d63}
 .m-art:has(img[src$="10-cover.jpg"])::after{display:none}
 .m-art img[src$="10-cover.jpg"]{object-fit:contain;object-position:center;padding:18px}
+.cover img[src$="10-cover.jpg"]{object-fit:cover;object-position:center top}
+.acq img[src$="10-cover.jpg"]{object-position:center 8%}

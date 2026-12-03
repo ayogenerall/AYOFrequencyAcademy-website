@@ -63,7 +63,7 @@ window.AFA_BLUEPRINTS = [
     details: "A practical resale framework covering sourcing, authentication considerations, pricing, listings, fulfillment and repeatable sourcing systems.",
     inside: ["Sourcing channels", "Authentication considerations", "Pricing and listings that sell", "Fulfillment and repeatable systems"] },
 
-  { n: "10", slug: "car-rental", title: "The Complete Car Rental Business Blueprint", cat: "acquisition", tag: "Acquisition", image: "assets/10.jpg", cover: "assets/10-cover.jpg", page: "car-rental-blueprint.html", titled: true, status: "available",
+  { n: "10", slug: "car-rental", title: "The Complete Car Rental Business Blueprint", cat: "acquisition", tag: "Acquisition", image: "assets/10-cover.jpg", cover: "assets/10-cover.jpg", page: "car-rental-blueprint.html", titled: true, status: "available",
     short: "From your first vehicle to a systemized rental fleet.",
     details: "Prestige Motion Case Study Edition. A 40-page operating guide in five stages (Validate, Launch, Operate, Optimize, Expand) and twelve chapters, with 8 SOPs, 6 worksheets, a launch checklist and a 90-day plan.",
     inside: ["Business model, setup and the insurance gate", "First vehicle, pricing and unit economics", "Booking, protection, pickup and return", "Cash, maintenance and the second-vehicle gate"] },
