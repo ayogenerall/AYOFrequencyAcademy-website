@@ -1,6 +1,6 @@
 /* ==========================================================================
    BLUEPRINT LIBRARY DATA
-   Order follows the official blueprint order (01–16).
+   Order follows the official blueprint order (01–23).
    • cat: income | business | creative | acquisition | credit | legacy
    • titled: true when the title is already printed on the artwork
      (so the site does not stack a second title on top of it)
@@ -96,16 +96,51 @@ window.AFA_BLUEPRINTS = [
   { n: "16", slug: "tufting", title: "Tufting Blueprint", cat: "creative", tag: "Creative", image: "assets/16.jpg", titled: true, status: "available",
     short: "Turn custom rugs into a creative product business.",
     details: "Learn the business side of tufting: equipment planning, design workflow, pricing, production, content, custom orders and scaling.",
-    inside: ["Equipment planning", "Design workflow and production", "Pricing custom orders", "Content and scaling"] }
+    inside: ["Equipment planning", "Design workflow and production", "Pricing custom orders", "Content and scaling"] },
+
+  { n: "17", slug: "liquidation-reselling", title: "Liquidation & Reselling Blueprint", cat: "income", tag: "Wholesale & Reselling", image: "assets/17.jpg", titled: false, status: "soon",
+    short: "Buy liquidation inventory right and resell it for profit.",
+    details: "How liquidation inventory moves: sourcing returns and overstock, reading manifests, condition grading, landed cost, resale channels, storage and cash cycles.",
+    inside: ["Sourcing pallets, lots and truckloads", "Manifests, grading and landed cost", "Resale channels and pricing", "Storage, cash flow and scaling"] },
+
+  { n: "18", slug: "phone-charging-station", title: "Phone Charging Station Business Blueprint", cat: "business", tag: "Vending & Automation", image: "assets/18.jpg", titled: false, status: "soon",
+    short: "Place charging kiosks where people need power most.",
+    details: "A framework for a phone charging station route: equipment options, location agreements, host revenue share, pricing models, maintenance and scaling across venues.",
+    inside: ["Kiosk and equipment options", "Locations and host agreements", "Pricing and revenue models", "Maintenance and route scaling"] },
+
+  { n: "19", slug: "car-wrap", title: "Car Wrap Business Startup Blueprint", cat: "business", tag: "Automotive", image: "assets/19.jpg", titled: false, status: "soon",
+    short: "Start a vinyl wrap shop for personal and fleet vehicles.",
+    details: "Startup planning for a car wrap business: services and materials, workspace and equipment, quoting, design workflow, fleet and commercial clients, and quality control.",
+    inside: ["Services, film and materials", "Workspace and equipment", "Quoting and design workflow", "Fleet clients and growth"] },
+
+  { n: "20", slug: "business-vehicle-financing", title: "Business Vehicle Financing Blueprint", cat: "credit", tag: "Automotive & Finance", image: "assets/20.jpg", titled: false, status: "soon",
+    short: "Finance vehicles in your business's name, the right way.",
+    details: "How businesses finance vehicles: loan vs. lease, commercial and fleet programs, what lenders review, personal guarantees, insurance and title, and keeping payments sustainable.",
+    inside: ["Loan, lease and fleet options", "What lenders review", "Guarantees, title and insurance", "Payment math and cash flow"] },
+
+  { n: "21", slug: "franchise-ownership", title: "Franchise Ownership Blueprint", cat: "acquisition", tag: "Business Ownership", image: "assets/21.jpg", titled: false, status: "soon",
+    short: "Evaluate, fund and run a franchise with your eyes open.",
+    details: "A buyer's framework for franchising: comparing brands, reading the Franchise Disclosure Document, total investment and fees, funding, territory, training and exit.",
+    inside: ["Choosing and comparing brands", "Reading the FDD and agreement", "Investment, fees and funding", "Opening, operating and exit"] },
+
+  { n: "22", slug: "truck-parking-lot", title: "Truck Parking Lot Business Blueprint", cat: "acquisition", tag: "Real Estate & Infrastructure", image: "assets/22.jpg", titled: false, status: "soon",
+    short: "Turn land into secure parking for trucks and trailers.",
+    details: "How truck parking works as a real estate business: site selection, zoning and permits, lot preparation, security, pricing, booking and tenant management.",
+    inside: ["Site selection and demand", "Zoning, permits and lot prep", "Security, pricing and booking", "Operations and expansion"] },
+
+  { n: "23", slug: "crypto-atm-network", title: "Crypto ATM Network Blueprint", cat: "acquisition", tag: "Cryptocurrency & Finance", image: "assets/23.jpg", titled: false, status: "soon",
+    short: "Understand what it takes to build a crypto ATM network.",
+    details: "A high-level framework for crypto ATM operations: money-transmission licensing and compliance, machines and software, locations, liquidity, fees, fraud prevention and risk. Follow all applicable laws.",
+    inside: ["Licensing and compliance landscape", "Machines, software and liquidity", "Locations and host agreements", "Fees, fraud prevention and risk"] }
 ];
 
 window.AFA_BUNDLES = [
   { key: "builder", name: "Builder Pack", serial: "PACK 01", line: "Income, business & creative models",
-    includes: ["01", "03", "04", "09", "15", "16"] },
+    includes: ["01", "03", "04", "09", "15", "16", "17", "18", "19"] },
   { key: "capital", name: "Capital Pack", serial: "PACK 02", line: "Credit, capital & protection",
-    includes: ["05", "06", "07", "08"] },
+    includes: ["05", "06", "07", "08", "20"] },
   { key: "acquisition", name: "Acquisition Pack", serial: "PACK 03", line: "Assets & operating businesses",
-    includes: ["02", "10", "11", "12", "13", "14"] },
+    includes: ["02", "10", "11", "12", "13", "14", "21", "22", "23"] },
   { key: "vault", name: "Complete Frequency", serial: "THE GENERAL'S VAULT", line: "Every blueprint + future releases",
     includes: "all", featured: true }
 ];

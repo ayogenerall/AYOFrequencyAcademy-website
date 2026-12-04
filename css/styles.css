@@ -564,3 +564,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;op
 .m-art img[src$="10-cover.jpg"]{object-fit:contain;object-position:center;padding:18px}
 .cover img[src$="10-cover.jpg"]{object-fit:cover;object-position:center top}
 .acq img[src$="10-cover.jpg"]{object-position:center 8%}
+
+/* Blueprints 17–23 artwork: show the whole card in the modal */
+.m-art img[src$="assets/17.jpg"],.m-art img[src$="assets/18.jpg"],.m-art img[src$="assets/19.jpg"],.m-art img[src$="assets/20.jpg"],.m-art img[src$="assets/21.jpg"],.m-art img[src$="assets/22.jpg"],.m-art img[src$="assets/23.jpg"]{object-fit:contain;object-position:center;background:#08090c}
+.acq img[src$="assets/21.jpg"],.acq img[src$="assets/22.jpg"],.acq img[src$="assets/23.jpg"]{transform:scale(1.35);transform-origin:78% 30%;object-position:center 22%;filter:brightness(.85)}

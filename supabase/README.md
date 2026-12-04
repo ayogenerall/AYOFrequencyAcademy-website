@@ -14,7 +14,7 @@ supabase/
 
 | Piece | What it does |
 |---|---|
-| `products` | Every blueprint (01–16), the 3 packs and The General's Vault. Public, read-only. |
+| `products` | Every blueprint (01–23), the 3 packs and The General's Vault. Public, read-only. |
 | `purchases` | One row per paid checkout. Written only by `stripe-webhook` (or by you). Buyers can read only their own rows. |
 | `waitlist` | "Notify me" emails from the site. Anyone can add; only you can read (Table Editor). |
 | `download_events` | A log of every download. Private. |

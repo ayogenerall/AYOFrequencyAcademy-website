@@ -60,7 +60,14 @@ window.AFA_CONFIG = {
     "13": { url: "", price: "" }, // Smoke Shop
     "14": { url: "", price: "" }, // Dispensary
     "15": { url: "", price: "" }, // Amazon FBA
-    "16": { url: "", price: "" }  // Tufting
+    "16": { url: "", price: "" },  // Tufting
+    "17": { url: "", price: "" },  // Liquidation & Reselling
+    "18": { url: "", price: "" },  // Phone Charging Station
+    "19": { url: "", price: "" },  // Car Wrap
+    "20": { url: "", price: "" },  // Business Vehicle Financing
+    "21": { url: "", price: "" },  // Franchise Ownership
+    "22": { url: "", price: "" },  // Truck Parking Lot
+    "23": { url: "", price: "" }   // Crypto ATM Network
   },
 
   /* Bundles + The General's Vault (all-access). */

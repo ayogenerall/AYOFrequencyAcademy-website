@@ -152,9 +152,9 @@
   renderProducts();
 
   /* ---------------- acquisition series ---------------- */
-  const acqOrder = ["10", "02", "11", "12", "13", "14"];
-  const acqLabel = { "10": "ACQUISITION", "02": "REAL ESTATE", "11": "ASSET", "12": "OPERATIONS", "13": "RETAIL", "14": "REGULATED" };
-  const acqName = { "10": "Car Rental", "02": "Wholesale", "11": "Self Storage", "12": "Print Shop", "13": "Smoke Shop", "14": "Dispensary" };
+  const acqOrder = ["10", "02", "11", "12", "13", "14", "21", "22", "23"];
+  const acqLabel = { "10": "ACQUISITION", "02": "REAL ESTATE", "11": "ASSET", "12": "OPERATIONS", "13": "RETAIL", "14": "REGULATED", "21": "OWNERSHIP", "22": "INFRASTRUCTURE", "23": "CRYPTO" };
+  const acqName = { "10": "Car Rental", "02": "Wholesale", "11": "Self Storage", "12": "Print Shop", "13": "Smoke Shop", "14": "Dispensary", "21": "Franchise Ownership", "22": "Truck Parking", "23": "Crypto ATMs" };
   $("#acqGrid").innerHTML = acqOrder.map((n) => {
     const p = byN(n); if (!p) return "";
     return `<a class="acq reveal" href="${p.page ? esc(p.page) : "#blueprint-" + n}">
