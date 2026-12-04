@@ -1,6 +1,6 @@
 /* ==========================================================================
    BLUEPRINT LIBRARY DATA
-   Order follows the official blueprint order (01–23).
+   Order follows the official blueprint order (01–24).
    • cat: income | business | creative | acquisition | credit | legacy
    • titled: true when the title is already printed on the artwork
      (so the site does not stack a second title on top of it)
@@ -131,7 +131,12 @@ window.AFA_BLUEPRINTS = [
   { n: "23", slug: "crypto-atm-network", title: "Crypto ATM Network Blueprint", cat: "acquisition", tag: "Cryptocurrency & Finance", image: "assets/23.jpg", titled: false, status: "soon",
     short: "Understand what it takes to build a crypto ATM network.",
     details: "A high-level framework for crypto ATM operations: money-transmission licensing and compliance, machines and software, locations, liquidity, fees, fraud prevention and risk. Follow all applicable laws.",
-    inside: ["Licensing and compliance landscape", "Machines, software and liquidity", "Locations and host agreements", "Fees, fraud prevention and risk"] }
+    inside: ["Licensing and compliance landscape", "Machines, software and liquidity", "Locations and host agreements", "Fees, fraud prevention and risk"] },
+
+  { n: "24", slug: "car-dealer-license-auction-access", title: "Car Dealer License & Auction Access Blueprint", cat: "acquisition", tag: "Automotive & Licensing", image: "assets/24.jpg", titled: false, status: "soon",
+    short: "Get licensed to buy at dealer-only auctions and resell vehicles.",
+    details: "How independent dealer licensing and auction access work: state license types and requirements, bonds and insurance, lot and office rules, auction registration, buying strategy, title work and compliant resale.",
+    inside: ["Dealer license types and state requirements", "Bonds, insurance and location rules", "Auction access and buying strategy", "Titles, reconditioning and compliant resale"] }
 ];
 
 window.AFA_BUNDLES = [
@@ -140,7 +145,7 @@ window.AFA_BUNDLES = [
   { key: "capital", name: "Capital Pack", serial: "PACK 02", line: "Credit, capital & protection",
     includes: ["05", "06", "07", "08", "20"] },
   { key: "acquisition", name: "Acquisition Pack", serial: "PACK 03", line: "Assets & operating businesses",
-    includes: ["02", "10", "11", "12", "13", "14", "21", "22", "23"] },
+    includes: ["02", "10", "11", "12", "13", "14", "21", "22", "23", "24"] },
   { key: "vault", name: "Complete Frequency", serial: "THE GENERAL'S VAULT", line: "Every blueprint + future releases",
     includes: "all", featured: true }
 ];

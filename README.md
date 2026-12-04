@@ -17,7 +17,7 @@ This is the static website for **Ayo Frequency Academy** by Ayo General. It's pl
 ├── 404.html              ← "Wrong frequency" page
 ├── css/styles.css        ← all styling (design tokens at the top)
 ├── js/config.js          ← ✏️ checkout links, prices, socials, waitlist
-├── js/blueprints.js      ← ✏️ the 23 blueprints + bundles (titles, copy, order)
+├── js/blueprints.js      ← ✏️ the 24 blueprints + bundles (titles, copy, order)
 ├── js/main.js            ← interactions (filters, modal, search, menu)
 ├── js/academy.js         ← checkout links + waitlist (Supabase)
 ├── js/page.js            ← product page + library chrome
@@ -26,7 +26,7 @@ This is the static website for **Ayo Frequency Academy** by Ayo General. It's pl
 ├── css/pages.css         ← product page + library styles
 ├── assets/previews/NN/   ← sample pages shown on each product page
 ├── supabase/             ← database schema + Edge Functions (see supabase/README.md)
-├── assets/               ← logos, crest, blueprint artwork 01–23, icons
+├── assets/               ← logos, crest, blueprint artwork 01–24, icons
 ├── site.webmanifest      ← app icon / install metadata
 ├── robots.txt
 ├── .nojekyll             ← tells GitHub Pages to serve files untouched
@@ -45,7 +45,7 @@ Full setup and Stripe steps: **[supabase/README.md](supabase/README.md)**.
 
 ## Go-live checklist (edit `js/config.js` only)
 
-1. **Checkout links**: paste each blueprint's payment link (Stripe Payment Link, Gumroad, Lemon Squeezy, Stan, etc.) into `checkout["01"].url` … `checkout["23"].url`.
+1. **Checkout links**: paste each blueprint's payment link (Stripe Payment Link, Gumroad, Lemon Squeezy, Stan, etc.) into `checkout["01"].url` … `checkout["24"].url`.
 2. **Prices**: set `price: "47"` (shows as `$47`). Leave it as `""` to hide the price.
 3. **Bundles / Vault**: fill in `bundles.builder`, `capital`, `acquisition` and `vault`.
 4. **Waitlist**: set `formEndpoint` (for example a free [Formspree](https://formspree.io) form URL) **or** `contactEmail`.

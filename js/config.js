@@ -67,7 +67,8 @@ window.AFA_CONFIG = {
     "20": { url: "", price: "" },  // Business Vehicle Financing
     "21": { url: "", price: "" },  // Franchise Ownership
     "22": { url: "", price: "" },  // Truck Parking Lot
-    "23": { url: "", price: "" }   // Crypto ATM Network
+    "23": { url: "", price: "" },  // Crypto ATM Network
+    "24": { url: "", price: "" }   // Car Dealer License & Auction Access
   },
 
   /* Bundles + The General's Vault (all-access). */
